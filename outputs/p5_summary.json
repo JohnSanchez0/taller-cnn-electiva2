@@ -1,0 +1,44 @@
+{
+  "yolov8n": {
+    "modelo": "yolov8n.pt",
+    "fotogramas": 1230,
+    "tiempo_s": 29.14,
+    "fps": 42.21,
+    "ms_por_fotograma": 23.69,
+    "detecciones_totales": 5049,
+    "objetos_unicos": 95,
+    "conteo_por_clase": {
+      "car": 53,
+      "truck": 31,
+      "motorcycle": 4,
+      "person": 4,
+      "bus": 2,
+      "suitcase": 1
+    }
+  },
+  "yolov8s": {
+    "modelo": "yolov8s.pt",
+    "fotogramas": 1230,
+    "tiempo_s": 19.18,
+    "fps": 64.14,
+    "ms_por_fotograma": 15.59,
+    "detecciones_totales": 5365,
+    "objetos_unicos": 115,
+    "conteo_por_clase": {
+      "truck": 65,
+      "car": 26,
+      "motorcycle": 10,
+      "person": 5,
+      "bus": 3,
+      "traffic light": 3,
+      "suitcase": 2,
+      "bicycle": 1
+    }
+  },
+  "video_info": {
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "duration_s": 20.5
+  }
+}

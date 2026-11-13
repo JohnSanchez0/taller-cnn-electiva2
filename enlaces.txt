@@ -1,0 +1,10 @@
+Repositorio GitHub (publico):
+https://github.com/JohnSanchez0/taller-cnn-electiva2
+
+Cuadernos en Google Colab:
+- Proyecto 1: https://colab.research.google.com/github/JohnSanchez0/taller-cnn-electiva2/blob/main/01_Proyecto1_CNN_Keras.ipynb
+- Proyecto 2: https://colab.research.google.com/github/JohnSanchez0/taller-cnn-electiva2/blob/main/02_Proyecto2_Perros_y_Gatos.ipynb
+- Proyecto 5: https://colab.research.google.com/github/JohnSanchez0/taller-cnn-electiva2/blob/main/03_Proyecto5_YOLO_Tiempo_Real.ipynb
+
+Video de demostracion (agregar enlace despues de grabarlo):
+PENDIENTE_ENLACE_VIDEO_DEMO

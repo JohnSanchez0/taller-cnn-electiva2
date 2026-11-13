@@ -1,0 +1,78 @@
+{
+  "dense_vs_cnn": [
+    {
+      "Modelo": "Red Densa Base",
+      "Parametros": 101770,
+      "Test Accuracy": 0.874,
+      "Tiempo (s)": 8.01
+    },
+    {
+      "Modelo": "CNN Base",
+      "Parametros": 220234,
+      "Test Accuracy": 0.9091,
+      "Tiempo (s)": 15.77
+    }
+  ],
+  "filters_table": [
+    {
+      "Filtros_Capa1": 16,
+      "Filtros_Capa2": 32,
+      "Parametros": 105866,
+      "Val_Accuracy": 0.9163,
+      "Test_Accuracy": 0.9049,
+      "Tiempo_s": 9.83
+    },
+    {
+      "Filtros_Capa1": 32,
+      "Filtros_Capa2": 64,
+      "Parametros": 220234,
+      "Val_Accuracy": 0.9182,
+      "Test_Accuracy": 0.9092,
+      "Tiempo_s": 13.57
+    },
+    {
+      "Filtros_Capa1": 64,
+      "Filtros_Capa2": 128,
+      "Parametros": 476618,
+      "Val_Accuracy": 0.9205,
+      "Test_Accuracy": 0.9127,
+      "Tiempo_s": 24.77
+    }
+  ],
+  "dropout": {
+    "no_drop_train_acc": 0.9661,
+    "no_drop_val_acc": 0.9164,
+    "no_drop_test_acc": 0.9118,
+    "with_drop_train_acc": 0.9397,
+    "with_drop_val_acc": 0.9283,
+    "with_drop_test_acc": 0.9142
+  },
+  "total_params": 220234,
+  "top_confusions": [
+    {
+      "real": "Camiseta",
+      "pred": "Camisa",
+      "cantidad": 102
+    },
+    {
+      "real": "Camisa",
+      "pred": "Camiseta",
+      "cantidad": 97
+    },
+    {
+      "real": "Abrigo",
+      "pred": "Camisa",
+      "cantidad": 89
+    },
+    {
+      "real": "Abrigo",
+      "pred": "Sueter",
+      "cantidad": 85
+    },
+    {
+      "real": "Sueter",
+      "pred": "Camisa",
+      "cantidad": 68
+    }
+  ]
+}

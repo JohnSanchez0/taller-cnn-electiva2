@@ -1,0 +1,92 @@
+{
+  "comparacion_modelos": [
+    {
+      "Modelo": "Sin aumento de datos",
+      "Train_Acc_Final": 0.9942,
+      "Val_Acc_Final": 0.8094,
+      "Val_Loss_Final": 1.3257,
+      "Brecha_Overfitting": 0.1849
+    },
+    {
+      "Modelo": "Con aumento de datos + Dropout",
+      "Train_Acc_Final": 0.8288,
+      "Val_Acc_Final": 0.8568,
+      "Val_Loss_Final": 0.3325,
+      "Brecha_Overfitting": -0.028
+    }
+  ],
+  "total_params": 4828481,
+  "fotos_propias": [
+    {
+      "Archivo": "gato_1.jpg",
+      "Real": "gato",
+      "Prediccion": "perro",
+      "Confianza_%": 77.77,
+      "Correcto": false
+    },
+    {
+      "Archivo": "gato_2.jpg",
+      "Real": "gato",
+      "Prediccion": "perro",
+      "Confianza_%": 55.89,
+      "Correcto": false
+    },
+    {
+      "Archivo": "gato_3.jpg",
+      "Real": "gato",
+      "Prediccion": "gato",
+      "Confianza_%": 51.21,
+      "Correcto": true
+    },
+    {
+      "Archivo": "gato_4.jpg",
+      "Real": "gato",
+      "Prediccion": "perro",
+      "Confianza_%": 92.26,
+      "Correcto": false
+    },
+    {
+      "Archivo": "perro_1.jpg",
+      "Real": "perro",
+      "Prediccion": "perro",
+      "Confianza_%": 95.89,
+      "Correcto": true
+    },
+    {
+      "Archivo": "perro_2.jpg",
+      "Real": "perro",
+      "Prediccion": "perro",
+      "Confianza_%": 91.04,
+      "Correcto": true
+    },
+    {
+      "Archivo": "perro_3.jpg",
+      "Real": "perro",
+      "Prediccion": "perro",
+      "Confianza_%": 89.3,
+      "Correcto": true
+    },
+    {
+      "Archivo": "perro_4.jpg",
+      "Real": "perro",
+      "Prediccion": "perro",
+      "Confianza_%": 96.87,
+      "Correcto": true
+    },
+    {
+      "Archivo": "perro_5.jpg",
+      "Real": "perro",
+      "Prediccion": "perro",
+      "Confianza_%": 63.25,
+      "Correcto": true
+    },
+    {
+      "Archivo": "perro_6.jpg",
+      "Real": "perro",
+      "Prediccion": "perro",
+      "Confianza_%": 98.58,
+      "Correcto": true
+    }
+  ],
+  "aciertos_fotos_propias": 7
+}

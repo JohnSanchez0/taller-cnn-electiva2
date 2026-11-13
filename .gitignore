@@ -1,0 +1,11 @@
+# Archivos pesados o temporales fuera del repo
+video_grupo.mov
+outputs/video_yolo_anotado.mp4
+datasets/
+models/
+*.h5
+*.pt
+__pycache__/
+.ipynb_checkpoints/
+runs/
+Taller_CNN_Grupo.zip
